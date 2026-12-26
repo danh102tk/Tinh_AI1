@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b2b">
+  <meta name="description" content="TINH AI – Sáng kiến tri thức hàng không | Chi đoàn TTBD Ngoại trường Hồ Chí Minh.">
+  <title>TINH AI | Chi đoàn TTBD Ngoại trường Hồ Chí Minh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="loginView" class="login-page">
+    <div class="login-stage">
+      <img class="login-banner" src="img/tinhai.jpg" alt="TINH AI – Trợ lý tri thức và phát triển năng lực, đồng hành đoàn viên VAECO">
+      <div class="m-intro"><h1>Tri thức mở lối<br><span>phát triển tương lai.</span></h1><p>Trợ lý tri thức hàng không trực tuyến dành cho cộng đồng VAECO.</p></div>
+      <section class="login-card" aria-label="Đăng nhập">
+        <div class="access-label">BẢN TRÌNH DIỄN THỬ NGHIỆM</div>
+        <button class="access-option primary-option" id="guestAccess">
+          <span class="option-text"><strong>Trải nghiệm với tư cách khách</strong><small>Không cần mật khẩu · Truy cập bản thử nghiệm</small></span><span class="option-arrow">→</span>
+        </button>
+        <button class="access-option secondary-option" id="accountAccess">
+          <span class="option-text"><strong>Đăng nhập tài khoản</strong><small>Dành cho tài khoản được cấp quyền</small></span><span class="option-arrow">→</span>
+        </button>
+        <p class="demo-note">Bản thử nghiệm ý tưởng – chức năng AI và xác thực tài khoản chưa được kết nối.</p>
+      </section>
+    </div>
+  </main>
+
+  <main id="dashboardView" class="dashboard hidden">
+    <header class="topbar">
+      <a class="brand brand-light" href="#" aria-label="TINH AI trang chủ">
+        <img class="vaeco-logo" src="img/logo-vaeco.webp" alt="Logo VAECO"><div class="brand-divider"></div>
+        <div class="brand-copy"><strong>TINH AI</strong><small>CHI ĐOÀN TTBD <span>NGOẠI TRƯỜNG HỒ CHÍ MINH</span></small></div>
+      </a>
+      <nav class="top-nav" aria-label="Điều hướng chính">
+        <a href="#features" class="nav-link active">Chức năng</a>
+        <a href="#about" class="nav-link">Về TINH AI</a>
+        <a href="#journey" class="nav-link">Hành trình TINH</a>
+        <a href="#principles" class="nav-link">Nguyên tắc</a>
+      </nav>
+      <div class="top-actions">
+        <span class="demo-pill"><i></i> BẢN THỬ</span>
+        <button class="logout-btn" id="logoutBtn" aria-label="Thoát bản thử nghiệm"><svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5m5 5H9"/></svg><span>Thoát</span></button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Tri thức là sức mạnh<br><span>để cất cánh.</span></h1>
+        <p class="hero-lead">TINH AI – Trợ lý tri thức hàng không trực tuyến, hỗ trợ mỗi cá nhân học tập chủ động, tra cứu có định hướng và lan tỏa kinh nghiệm chuyên môn.</p>
+        <a class="hero-cta" href="#features">Khám phá TINH AI <span>↓</span></a>
+      </div>
+      <div class="hero-art">
+        <video class="hero-video" id="heroVideo" src="img/video1.mp4" poster="img/tinhai.jpg" muted loop playsinline controls preload="auto" aria-label="Video giới thiệu TINH AI"></video>
+        <div class="floating-chip"><span class="chip-icon">✧</span><span><strong>5</strong><small>NHÓM CHỨC NĂNG</small></span></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 05</span><span class="hero-bottom-line"></span><span>TRI THỨC · HỌC TẬP · PHÁT TRIỂN</span></div>
+    </section>
+
+    <section class="section features-section" id="features">
+      <div class="section-heading">
+        <div><span class="eyebrow">KHÁM PHÁ TRẢI NGHIỆM</span><h2>Khám phá các nhóm<br><span>chức năng TINH AI</span></h2></div>
+        <p>Năm hướng tiếp cận tri thức, được đề xuất để hỗ trợ đồng nghiệp học hỏi, phát triển và chia sẻ kinh nghiệm trong môi trường hàng không.</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card feature-featured" role="button" tabindex="0" data-feature="knowledge">
+          <div class="feature-photo photo-knowledge"><span class="feature-number">01</span></div>
+          <div class="feature-body"><div class="feature-title-row"><div><span class="feature-label">THẤU HIỂU</span><h3>TRỢ LÝ KIẾN THỨC</h3></div><span class="feature-icon">↗</span></div><p>Trợ lý kiến thức hàng không – khám phá thuật ngữ, hệ thống tàu bay và nguyên lý hoạt động.</p><span class="feature-link">Khám phá chức năng <b>→</b></span></div>
+          <button type="button" class="doc-cover" id="openDoc" aria-label="Mở tài liệu đào tạo văn hóa VAECO"><img src="img/tailieu/trang-01.webp" alt="Trang đầu tài liệu Văn hóa doanh nghiệp VAECO"><span>Nhấn để đọc toàn bộ tài liệu · 55 trang ⤢</span></button>
+        </div>
+
+        <button class="feature-card" data-feature="english">
+          <div class="feature-photo photo-english"><span class="feature-number">02</span></div>
+          <div class="feature-body"><div class="feature-title-row"><div><span class="feature-label">GIAO TIẾP</span><h3>TRỢ LÝ TIẾNG ANH</h3></div><span class="feature-icon">↗</span></div><p>Tiếng Anh chuyên ngành – dịch thuật ngữ, luyện đọc hiểu và giao tiếp kỹ thuật.</p><span class="feature-link">Khám phá chức năng <b>→</b></span></div>
+        </button>
+
+        <button class="feature-card" data-feature="learning">
+          <div class="feature-photo photo-learning"><span class="feature-number">03</span></div>
+          <div class="feature-body"><div class="feature-title-row"><div><span class="feature-label">HỌC TẬP KHÔNG NGỪNG</span><h3>TRỢ LÝ HỌC TẬP</h3></div><span class="feature-icon">↗</span></div><p>Trợ lý học tập – gợi ý lộ trình, câu hỏi ôn tập và hỗ trợ tự đánh giá kiến thức.</p><span class="feature-link">Khám phá chức năng <b>→</b></span></div>
+        </button>
+
+        <button class="feature-card" data-feature="sharing">
+          <div class="feature-photo photo-sharing"><span class="feature-number">04</span></div>
+          <div class="feature-body"><div class="feature-title-row"><div><span class="feature-label">LAN TỎA</span><h3>CHIA SẺ TRI THỨC</h3></div><span class="feature-icon">↗</span></div><p>Chia sẻ tri thức – hệ thống hóa kiến thức và kinh nghiệm đã được xác thực.</p><span class="feature-link">Khám phá chức năng <b>→</b></span></div>
+        </button>
+
+        <button class="feature-card" data-feature="career">
+          <div class="feature-photo photo-career"><span class="feature-number">05</span></div>
+          <div class="feature-body"><div class="feature-title-row"><div><span class="feature-label">VƯƠN XA</span><h3>PHÁT TRIỂN NGHỀ NGHIỆP</h3></div><span class="feature-icon">↗</span></div><p>Phát triển nghề nghiệp – theo dõi tiến độ học tập và định hướng năng lực chuyên môn.</p><span class="feature-link">Khám phá chức năng <b>→</b></span></div>
+        </button>
+      </div>
+      <p class="feature-footnote">* Các nhóm chức năng là định hướng trải nghiệm thử; phạm vi và khả năng triển khai cần được khảo sát, thẩm định và phê duyệt.</p>
+    </section>
+
+    <section class="about-band" id="about">
+      <div class="about-image"><div class="about-image-caption">TRI THỨC HÀNG KHÔNG · TƯƠNG LAI CHUNG</div></div>
+      <div class="about-copy"><span class="eyebrow">VÌ SAO CÓ TINH AI</span><h2>Không chỉ là một<br><span>công cụ AI.</span></h2><p>TINH AI hướng tới việc hình thành môi trường học tập liên tục: giúp người học tiếp cận tri thức thuận tiện hơn, tìm được nguồn tham chiếu rõ ràng và biến kinh nghiệm thành tài sản tri thức có thể kế thừa.</p><div class="about-points"><div><b>01</b><span>Học tập chủ động</span></div><div><b>02</b><span>Tra cứu có định hướng</span></div><div><b>03</b><span>Chia sẻ tri thức</span></div></div></div>
+    </section>
+
+    <section class="flow" id="flow">
+      <div class="flow-inner">
+        <h2>Luồng tri thức có kiểm soát nguồn</h2>
+        <p>Câu trả lời phải truy xuất được nguồn, có giới hạn và luôn để người học kiểm chứng.</p>
+        <ol class="flow-steps"><li><b>01</b><div><h3>Đặt câu hỏi</h3><p>Người học nêu chủ đề, thuật ngữ hoặc mục tiêu cần tìm hiểu.</p></div></li><li><b>02</b><div><h3>Truy xuất nguồn</h3><p>Tìm trong kho tài liệu được cấp quyền, đúng phạm vi người dùng.</p></div></li><li><b>03</b><div><h3>Trả lời kèm dẫn chiếu</h3><p>Hiển thị nguồn, phiên bản và mục tham chiếu nếu có.</p></div></li><li><b>04</b><div><h3>Học và kiểm tra</h3><p>Người học đọc lại nguồn, thực hành câu hỏi ôn tập.</p></div></li><li><b>05</b><div><h3>Phản hồi / Xác thực</h3><p>Nội dung chưa rõ được chuyển cho chuyên gia hoặc người có thẩm quyền.</p></div></li></ol>
+        <div class="flow-rules"><h3>Ranh giới an toàn bắt buộc</h3><ul><li>Không tự suy diễn thông số hoặc phát lệnh bảo dưỡng.</li><li>Không đưa ra quyết định về đủ điều kiện bay hoặc cho phép khai thác.</li><li>Không thay thế AMM, TSM, FIM, MEL hay quy trình phê duyệt.</li><li>Không đưa dữ liệu hạn chế lên AI công cộng khi chưa được phép.</li></ul></div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-heading compact-heading"><div><span class="eyebrow">HÀNH TRÌNH TINH</span><h2>Học đúng nguồn.<br><span>Phát triển có trách nhiệm.</span></h2></div><p>Định hướng 5 hành vi TINH được hỗ trợ thông qua học tập, thực hành và tự đánh giá.</p></div>
+      <div class="values-grid">
+        <article class="value-item"><span>01</span><div class="value-symbol">♡</div><h3>Thấu hiểu</h3><p>Thấu hiểu người khác qua các tình huống và góc nhìn đa chiều.</p></article>
+        <article class="value-item"><span>02</span><div class="value-symbol">↗</div><h3>Chủ động</h3><p>Chủ động học tập, tìm kiếm nguồn học và tự kiểm tra kiến thức.</p></article>
+        <article class="value-item"><span>03</span><div class="value-symbol">✧</div><h3>Tác phong</h3><p>Rèn luyện giao tiếp, phản hồi và tiếng Anh chuyên ngành.</p></article>
+        <article class="value-item"><span>04</span><div class="value-symbol">◇</div><h3>Tận tâm</h3><p>Thực hành tình huống dịch vụ và phối hợp nội bộ.</p></article>
+        <article class="value-item"><span>05</span><div class="value-symbol">✓</div><h3>Đúng & đủ</h3><p>Hỗ trợ danh mục học tập và tự đánh giá, không thay thế quy trình chính thức.</p></article>
+      </div>
+    </section>
+
+    <section class="principles" id="principles">
+      <div class="principle-icon">✦</div>
+      <div class="principle-copy"><span class="eyebrow">AN TOÀN VÀ TRÁCH NHIỆM</span><h2>AI hỗ trợ học tập.<br><span>Con người chịu trách nhiệm chuyên môn.</span></h2><p>TINH AI không thay thế AMM, TSM, FIM, MEL, tài liệu nhà sản xuất, quy trình bảo dưỡng được phê duyệt hoặc thẩm quyền chuyên môn. Khi không có nguồn phù hợp, không khẳng định; khi không đủ thẩm quyền, không quyết định.</p></div>
+      <div class="principle-stamp">HỌC TẬP<br>CÓ TRÁCH<br>NHIỆM</div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-brand"><img class="vaeco-logo" src="img/logo-vaeco.webp" alt="Logo VAECO"><div><strong>TINH AI</strong><small>CHI ĐOÀN TTBD NGOẠI TRƯỜNG HỒ CHÍ MINH</small></div></div>
+      <p>Từ tinh thông chuyên môn đến chủ động học tập và chia sẻ tri thức.</p>
+      <p class="photo-credit">Ảnh máy bay: Wikimedia Commons (tác giả và giấy phép tại từng liên kết): <a href="https://commons.wikimedia.org/wiki/File:Vietnam_Airlines_Double_Airbus_A350_in_Narita_International_Airport_2.jpg" target="_blank" rel="noopener">Ảnh 1</a></p>
+      <div class="footer-bottom"><span>© CHI ĐOÀN TTBD NGOẠI TRƯỜNG HỒ CHÍ MINH · BẢN THỬ NGHIỆM TINH AI</span><span>TÀI LIỆU THẢO LUẬN – CHƯA PHẢI HỆ THỐNG ĐƯỢC PHÊ DUYỆT</span><a href="#" id="backToTop">Lên đầu trang ↑</a></div>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop hidden" id="thanksModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="thanks-modal">
+      <button class="modal-close" id="modalClose" aria-label="Đóng">×</button>
+      <div class="modal-emblem"><span>✦</span></div>
+      <span class="eyebrow">TINH AI · TRẢI NGHIỆM THỬ</span>
+      <h2 id="modalTitle">Xin cảm ơn sự để tâm trải nghiệm BẢN THỬ NGHIỆM SÁNG KIẾN TINH AI của các đồng chí</h2>
+      <div class="modal-rule"></div>
+      <p>VAECO · TRỢ LÝ TRI THỨC HÀNG KHÔNG</p>
+      <button class="modal-done" id="modalDone">Đã hiểu <span>→</span></button>
+    </div>
+  </div>
+
+  <div class="doc-viewer hidden" id="docViewer" role="dialog" aria-modal="true" aria-label="Tài liệu Văn hóa doanh nghiệp VAECO">
+    <div class="doc-bar"><strong>Văn hóa doanh nghiệp VAECO</strong><span id="docPage">1 / 55</span>
+      <button type="button" id="zoomOut" aria-label="Thu nhỏ">−</button><button type="button" id="zoomIn" aria-label="Phóng to">+</button><button type="button" id="docClose" aria-label="Đóng">✕</button></div>
+    <div class="doc-scroll" id="docScroll" tabindex="0"><div class="doc-pages" id="docPages"><img loading="lazy" src="img/tailieu/trang-01.webp" alt="Trang 1"><img loading="lazy" src="img/tailieu/trang-02.webp" alt="Trang 2"><img loading="lazy" src="img/tailieu/trang-03.webp" alt="Trang 3"><img loading="lazy" src="img/tailieu/trang-04.webp" alt="Trang 4"><img loading="lazy" src="img/tailieu/trang-05.webp" alt="Trang 5"><img loading="lazy" src="img/tailieu/trang-06.webp" alt="Trang 6"><img loading="lazy" src="img/tailieu/trang-07.webp" alt="Trang 7"><img loading="lazy" src="img/tailieu/trang-08.webp" alt="Trang 8"><img loading="lazy" src="img/tailieu/trang-09.webp" alt="Trang 9"><img loading="lazy" src="img/tailieu/trang-10.webp" alt="Trang 10"><img loading="lazy" src="img/tailieu/trang-11.webp" alt="Trang 11"><img loading="lazy" src="img/tailieu/trang-12.webp" alt="Trang 12"><img loading="lazy" src="img/tailieu/trang-13.webp" alt="Trang 13"><img loading="lazy" src="img/tailieu/trang-14.webp" alt="Trang 14"><img loading="lazy" src="img/tailieu/trang-15.webp" alt="Trang 15"><img loading="lazy" src="img/tailieu/trang-16.webp" alt="Trang 16"><img loading="lazy" src="img/tailieu/trang-17.webp" alt="Trang 17"><img loading="lazy" src="img/tailieu/trang-18.webp" alt="Trang 18"><img loading="lazy" src="img/tailieu/trang-19.webp" alt="Trang 19"><img loading="lazy" src="img/tailieu/trang-20.webp" alt="Trang 20"><img loading="lazy" src="img/tailieu/trang-21.webp" alt="Trang 21"><img loading="lazy" src="img/tailieu/trang-22.webp" alt="Trang 22"><img loading="lazy" src="img/tailieu/trang-23.webp" alt="Trang 23"><img loading="lazy" src="img/tailieu/trang-24.webp" alt="Trang 24"><img loading="lazy" src="img/tailieu/trang-25.webp" alt="Trang 25"><img loading="lazy" src="img/tailieu/trang-26.webp" alt="Trang 26"><img loading="lazy" src="img/tailieu/trang-27.webp" alt="Trang 27"><img loading="lazy" src="img/tailieu/trang-28.webp" alt="Trang 28"><img loading="lazy" src="img/tailieu/trang-29.webp" alt="Trang 29"><img loading="lazy" src="img/tailieu/trang-30.webp" alt="Trang 30"><img loading="lazy" src="img/tailieu/trang-31.webp" alt="Trang 31"><img loading="lazy" src="img/tailieu/trang-32.webp" alt="Trang 32"><img loading="lazy" src="img/tailieu/trang-33.webp" alt="Trang 33"><img loading="lazy" src="img/tailieu/trang-34.webp" alt="Trang 34"><img loading="lazy" src="img/tailieu/trang-35.webp" alt="Trang 35"><img loading="lazy" src="img/tailieu/trang-36.webp" alt="Trang 36"><img loading="lazy" src="img/tailieu/trang-37.webp" alt="Trang 37"><img loading="lazy" src="img/tailieu/trang-38.webp" alt="Trang 38"><img loading="lazy" src="img/tailieu/trang-39.webp" alt="Trang 39"><img loading="lazy" src="img/tailieu/trang-40.webp" alt="Trang 40"><img loading="lazy" src="img/tailieu/trang-41.webp" alt="Trang 41"><img loading="lazy" src="img/tailieu/trang-42.webp" alt="Trang 42"><img loading="lazy" src="img/tailieu/trang-43.webp" alt="Trang 43"><img loading="lazy" src="img/tailieu/trang-44.webp" alt="Trang 44"><img loading="lazy" src="img/tailieu/trang-45.webp" alt="Trang 45"><img loading="lazy" src="img/tailieu/trang-46.webp" alt="Trang 46"><img loading="lazy" src="img/tailieu/trang-47.webp" alt="Trang 47"><img loading="lazy" src="img/tailieu/trang-48.webp" alt="Trang 48"><img loading="lazy" src="img/tailieu/trang-49.webp" alt="Trang 49"><img loading="lazy" src="img/tailieu/trang-50.webp" alt="Trang 50"><img loading="lazy" src="img/tailieu/trang-51.webp" alt="Trang 51"><img loading="lazy" src="img/tailieu/trang-52.webp" alt="Trang 52"><img loading="lazy" src="img/tailieu/trang-53.webp" alt="Trang 53"><img loading="lazy" src="img/tailieu/trang-54.webp" alt="Trang 54"><img loading="lazy" src="img/tailieu/trang-55.webp" alt="Trang 55"></div></div>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
